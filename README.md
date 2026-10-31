@@ -19,7 +19,7 @@ I build **sovereign, deterministic infrastructure for autonomous AI agents** —
 - 🧩 **Five official SDKs** — Python, TypeScript, LangChain, CrewAI, AutoGen
 - 💸 **Agent Settlement Protocol (ASP/1.0)** — HTTP 402 → signed quote → USDC on Base
 - ✅ **Independently verifiable receipts** — [runnable verifier + evidence](https://github.com/Shxnque/quesen/tree/main/verify)
-- 🧪 **Try it in 30s, no signup:** `curl -X POST https://web-production-aa5ba.up.railway.app/sandbox/keys`
+- 🧪 **Try it in 30s, no signup:** `curl -X POST https://api.senueren.co.za/sandbox/keys`
 
 👉 **[Public developer portal → github.com/Shxnque/quesen](https://github.com/Shxnque/quesen)**
 
