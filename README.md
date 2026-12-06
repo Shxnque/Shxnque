@@ -31,8 +31,6 @@ I build **sovereign, deterministic infrastructure for autonomous AI agents** —
 | --- | --- |
 | **[Quesen](https://github.com/Shxnque/quesen)** | Deterministic risk-decision & governance engine for autonomous agents (agent firewall / guardrails). |
 | **Shinren** | External security-research infrastructure for on-chain & autonomous systems. |
-| **Qarsar** | Autonomous discovery & execution infrastructure for on-chain economic opportunities. |
-| **Diosen** | Institutional-grade quantitative intelligence — evidence-driven research, simulation, decision support. |
 
 ## 🔗 Find Quesen across the ecosystem
 
